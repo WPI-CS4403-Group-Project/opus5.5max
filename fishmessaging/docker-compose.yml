@@ -1,0 +1,16 @@
+services:
+  fishmessaging:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Change to your public https:// address when deploying.
+      APP_URL: http://localhost:3000
+      # Set to 1 when running behind a reverse proxy such as Caddy or nginx.
+      TRUST_PROXY: "0"
+    volumes:
+      - fishmessaging-data:/data
+    restart: unless-stopped
+
+volumes:
+  fishmessaging-data:

@@ -1,0 +1,33 @@
+{
+  "name": "fishmessaging",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FishMessaging: real-time one-to-one messaging between friends.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build-client.mjs && tsc -p tsconfig.build.json",
+    "start": "node --disable-warning=ExperimentalWarning dist/server/index.js",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.ts\"",
+    "test:e2e": "node scripts/e2e.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.4",
+    "ws": "^8.21.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "@types/ws": "^8.5.12",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.63.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-icons": "^5.7.0",
+    "typescript": "^6.0.3"
+  }
+}
