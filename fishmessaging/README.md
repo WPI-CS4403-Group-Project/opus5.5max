@@ -22,7 +22,7 @@ see when their latest message has been read, and everyone can upload a profile p
 
 Also included: instant updates on every open device, unread counts, a phone-friendly layout,
 dark mode, and keyboard shortcuts (Enter sends, Shift+Enter adds a line, Up arrow edits your
-last message, Esc cancels an edit).
+last message, Esc cancels an edit).scm-history-item:c%3A%5CUsers%5CJustin%5CDesktop%5CAi%20built%20security%20websites%5Cfishmessaging?%7B%22repositoryId%22%3A%22scm0%22%2C%22historyItemId%22%3A%222e9064cf069092ff42aad97bbf96f40454c1035d%22%2C%22historyItemDisplayId%22%3A%222e9064c%22%7D
 
 ## Run it
 
